@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Add Booking</title>
+        {% load static %}
+        <link rel="stylesheet" href="{% static 'booking/styles.css' %}">
+    </head>
+    <body>
+        <div>
+            <h1>Book a visit</h1>
+
+            <form method="post">
+                {% csrf_token %} <label for="reason">Reason:</label><br>
+                <input type="text" name="reason" placeholder="Reason"><br><br>
+                ...
+            </form>
+
+            
+            <br><br>
+
+            <a href="{% url 'booking:index' %}">&lt;&lt; All Bookings</a>
+        </div>
+    </body>
+</html>
